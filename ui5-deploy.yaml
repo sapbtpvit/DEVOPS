@@ -2,7 +2,7 @@
 
 specVersion: "4.0"
 metadata:
-  name: abapdevDEVOPS
+  name: abapdev-devop
 type: application
 resources:
   configuration:
